@@ -1,7 +1,13 @@
 👋 Hi, I'm Bhavesh Patil
 
-<h3 align="center">☁️ Aspiring Cloud & DevOps Engineer | AWS | Kubernetes | CI/CD</h3><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=BHAVESH%20PATIL&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descAlignY=60&descSize=18" width="100%" />
+<p align="center">
+  <b style="font-size:55px;">𝓑𝓟</b>
+  <br/>
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  <br/>
+  <h1 align="center">BHAVESH PATIL</h1>
+  <h3 align="center">Cloud & DevOps Engineer</h3>
+  <p align="center">AWS | Docker | Kubernetes | CI/CD</p>
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Cloud+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Learning+%7C+Building+%7C+Deploying" />
 </p>---
@@ -15,7 +21,7 @@
 - 🐳 Working with Docker and Kubernetes
 - ⚙️ Building CI/CD pipelines using Jenkins and GitHub Actions
 - 🔧 Interested in Cloud Automation and Infrastructure Management
-- 🎯 Actively looking for AWS Cloud / DevOps Internship opportunities
+- 🎯 Interested in Cloud Engineering and DevOps opportunities
 
 ---
 
@@ -79,27 +85,39 @@
 
 ---
 
+🏆 Internship Experience
+
+1. AWS Internship – EWB Courses
+
+- Successfully completed a 1-month AWS Internship.
+- Worked on assigned real-world project.
+- Gained practical exposure to AWS Cloud concepts.
+
+Certificate Details:
+
+- Certificate ID: EWB/INT/2026/1661
+- Issue Date: 24 October 2026
+
+2. Cloud Computing & DevOps Internship – Codomax Digital Solutions
+
+- Successfully completed a 1-month internship in Cloud Computing & DevOps.
+- Completed assigned tasks and practical activities.
+- Gained exposure to Cloud Computing and DevOps concepts.
+
+Certificate Details:
+
+- Duration: 01 November 2026 – 29 November 2026
+- Certificate ID: CDM/CERT/742592
+- Issue Date: 25 November 2026
+
+---
+
 📚 Certifications & Learning
 
 - AWS Cloud Computing practical training
 - Coursera certifications
 - Hands-on AWS and DevOps learning
 - Continuous technical skill development
-
----
-
-💼 Internship Opportunities
-
-🎯 Currently looking for opportunities in:
-
-- AWS Cloud Engineer Intern
-- Cloud Computing Intern
-- DevOps Engineer Intern
-- Junior Cloud Engineer
-
-📍 Preferred Location: Hyderabad, India
-
-I am eager to contribute to real-world projects, learn from experienced professionals and grow in the Cloud & DevOps field.
 
 ---
 
