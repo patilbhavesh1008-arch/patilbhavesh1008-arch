@@ -1,7 +1,7 @@
 👋 Hi, I'm Bhavesh Patil
 
 <p align="center">
-  <img src="./bhavesh-patil-github-banner.png" width="100%" alt="Bhavesh Patil - Cloud & DevOps Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=BHAVESH%20PATIL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Bhavesh Patil - Cloud and DevOps Engineer" />
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Cloud+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Learning+%7C+Building+%7C+Deploying" alt="Typing animation" />
 </p>---
@@ -54,30 +54,6 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
 </p>---
-
-🚀 Featured Projects
-
-1. AWS VPC Peering
-
-- Created and configured AWS VPC networking.
-- Configured public and private subnets.
-- Set up route tables and security groups.
-- Established connectivity using VPC Peering.
-
-2. Kubernetes Application Deployment
-
-- Containerized application using Docker.
-- Deployed applications on Kubernetes.
-- Implemented CI/CD using Jenkins.
-- Worked with Kubernetes deployments and services.
-
-3. E-Commerce Microservices
-
-- Working on a microservices-based application.
-- Exploring containerization and service deployment.
-- Practicing DevOps workflows and cloud integration.
-
----
 
 🏆 Internship Experience
 
@@ -145,4 +121,6 @@ Certificate Details:
   <b>⭐ Thanks for visiting my GitHub Profile!</b>
   <br/>
   <i>Always Learning | Always Building | Always Growing ❤️</i>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=130&section=footer&animation=twinkling" width="100%" alt="Animated footer wave" />
 </p>
