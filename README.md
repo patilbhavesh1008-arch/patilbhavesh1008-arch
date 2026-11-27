@@ -1,7 +1,13 @@
 👋 Hi, I'm Bhavesh Patil
 
 <p align="center">
-  <img src="./bhavesh-patil-github-banner.png" width="100%" alt="Bhavesh Patil - Cloud & DevOps Engineer" />
+  <b style="font-size:55px;">𝓑𝓟</b>
+  <br/>
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  <br/>
+  <h1 align="center">BHAVESH PATIL</h1>
+  <h3 align="center">Cloud & DevOps Engineer</h3>
+  <p align="center">AWS | Docker | Kubernetes | CI/CD</p>
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Cloud+Engineer;AWS+%7C+Docker+%7C+Kubernetes;Learning+%7C+Building+%7C+Deploying" />
 </p>---
@@ -145,4 +151,6 @@ Certificate Details:
   <b>⭐ Thanks for visiting my GitHub Profile!</b>
   <br/>
   <i>Always Learning | Always Building | Always Growing ❤️</i>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
 </p>
