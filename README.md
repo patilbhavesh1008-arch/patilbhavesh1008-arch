@@ -6,10 +6,6 @@
 
 **Learning • Building • Improving**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavesh-patil-940126350)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patilbhavesh1008-arch)
-[![Email](https://img.shields.io/badge/Email-Contact-D4AF37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patilbhavesh1008@gmail.com)
-
 </div>
 
 ---
@@ -25,9 +21,7 @@
 
 ---
 
-## 🚀 Languages & Tools
-
-### ☁️ AWS Cloud
+## ☁️ AWS Cloud Skills
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
@@ -38,7 +32,9 @@
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
 ![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-### ⚙️ DevOps & CI/CD
+---
+
+## ⚙️ DevOps & CI/CD Tools
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -47,7 +43,7 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 
-### 📊 Monitoring & Tools
+### Monitoring & Development Tools
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
@@ -55,6 +51,28 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+---
+
+## 🎯 Areas of Interest
+
+- AWS Cloud Infrastructure
+- High Availability and Load Balancing
+- Auto Scaling and Cloud Deployment
+- Containerization with Docker
+- Kubernetes Application Deployment
+- CI/CD Pipeline Automation
+- Cloud Monitoring and Observability
+
+---
+
+## 📚 Currently Learning
+
+- Advanced AWS Cloud Infrastructure
+- Docker and Kubernetes
+- Jenkins and GitHub Actions
+- Argo CD and Continuous Deployment
+- Prometheus and Grafana
 
 ---
 
@@ -104,6 +122,8 @@
 
 <div align="center">
 
-*Thanks for visiting my profile! ❤️*
+### Thanks for visiting my profile! ❤️
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:17365D,100:D4AF37&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated navy blue and gold footer"/>
 
 </div>
